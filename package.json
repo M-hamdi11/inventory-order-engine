@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "build": "tsc --noEmit",
     "seed": "tsx src/seed/seed.ts"
   },
   "keywords": [],

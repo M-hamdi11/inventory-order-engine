@@ -7,13 +7,7 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "resolveJsonModule": true,
-    "types": [
-      "node"
-    ]
+    "resolveJsonModule": true
   },
-  "include": [
-    "src/**/*",
-    "api/**/*"
-  ]
+  "include": ["src/**/*", "api/**/*"]
 }
